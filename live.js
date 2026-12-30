@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://smotrim-filmix.xyz/Dzgumi-2026-R4gd");
+  window.location.replace("https://smotrim-filmix.xyz/Igra-2026-H6bs");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
